@@ -1,0 +1,38 @@
+# History of the project
+
+This document exists to record milestones of the project, making the history of the development available.
+
+## Early days - March 2024
+
+The project was started by Phillip Phoelich in March 2024. Initially, he was the sole developer on the game.
+
+His reasons for starting the project was because he enjoyed making games as a hobby, he wanted to learn Rust and Bevy and also thought it could be cool with a clone of the Warcraft III Custom Map Castle Fight to play with friends at LAN parties.
+
+_The very first gif of the project:_
+
+![bevy-project](https://github.com/phillipphoenix/bevy-castle-fight/assets/1041154/e481f775-cfa1-4e3b-9775-16ae924f32dd)
+
+A little more work was done during this period with some further improvements:
+
+![bevy-project-2](https://github.com/phillipphoenix/bevy-castle-fight/assets/1041154/7386dcfa-3cac-4c50-a8e4-981ea3f8c2dd)
+
+_Showing units dealing damage_
+
+![bevy-project-3 - attacking](https://github.com/phillipphoenix/bevy-castle-fight/assets/1041154/29fc0f18-323b-4e21-a8e3-b6e424729018)
+
+_Showing building placement_
+
+![bevy-project-4 - building placement](https://github.com/phillipphoenix/bevy-castle-fight/assets/1041154/2f8d63dc-9a85-4c79-91bd-86318aa658b3)
+
+## A team is formed - 26th of March 2024
+
+After discussing the project with some friends and colleagues, the game Phillip had started working on alone, became a group project.
+
+The team grew to include the following people:
+
+- Lasse
+- Mikkel
+- Rasmus
+- Phillip
+
+We had an initial meeting, talking about the project and defining some tasks.
