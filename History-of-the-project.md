@@ -1,8 +1,6 @@
-# History of the project
-
 This document exists to record milestones of the project, making the history of the development available.
 
-## Early days - March 2024
+# Early days - March 2024
 
 The project was started by Phillip Phoelich in March 2024. Initially, he was the sole developer on the game.
 
@@ -24,7 +22,7 @@ _Showing building placement_
 
 ![bevy-project-4 - building placement](https://github.com/phillipphoenix/bevy-castle-fight/assets/1041154/2f8d63dc-9a85-4c79-91bd-86318aa658b3)
 
-## A team is formed - 26th of March 2024
+# A team is formed - 26th of March 2024
 
 After discussing the project with some friends and colleagues, the game Phillip had started working on alone, became a group project.
 
