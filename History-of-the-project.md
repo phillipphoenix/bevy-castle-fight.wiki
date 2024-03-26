@@ -22,6 +22,11 @@ _Showing building placement_
 
 ![bevy-project-4 - building placement](https://github.com/phillipphoenix/bevy-castle-fight/assets/1041154/2f8d63dc-9a85-4c79-91bd-86318aa658b3)
 
+_Loading a map made in LDtk_
+
+![bevy-project-5 - loading map](https://github.com/phillipphoenix/bevy-castle-fight/assets/1041154/1ad1bf72-f863-47ea-86ff-b2773f89764f)
+
+
 # A team is formed - 26th of March 2024
 
 After discussing the project with some friends and colleagues, the game Phillip had started working on alone, became a group project.
