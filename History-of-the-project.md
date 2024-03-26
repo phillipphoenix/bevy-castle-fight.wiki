@@ -33,4 +33,6 @@ The team grew to include the following people:
 - Rasmus
 - Phillip
 
-We had an initial meeting, talking about the project and defining some tasks.
+We had an initial meeting, talking about the project and defining some tasks:
+
+![image](https://github.com/phillipphoenix/bevy-castle-fight/assets/1041154/4eb4bfb3-1e0f-4f6e-b49f-a6479686fc5b)
