@@ -33,7 +33,6 @@ After discussing the project with some friends and colleagues, the game Phillip 
 
 The team grew to include the following people:
 
-- Lasse
 - Mikkel
 - Rasmus
 - Phillip
