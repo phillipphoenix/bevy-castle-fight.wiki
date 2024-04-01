@@ -1,1 +1,3 @@
-Welcome to the bevy-castle-fight wiki!
+# Project history
+
+Check the projects history here: 
