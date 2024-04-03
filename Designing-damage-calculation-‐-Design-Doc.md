@@ -21,6 +21,21 @@ On the 3rd of April 2024 we decided to go with the following setup:
 The damage calculation is: `attack damage + (magic damage * elemental modifier)`
 
 Attack damage is either `Normal` or `Siege` damage depending on the type of armour the defender has.
+And the armour is currently just a type (indicating which attack damage is used). It has no value.
+
+Example:
+
+The attacker, a spear unit has: 5 `Normal` damage, 2 `Siege` damage and 3 `Magic` damage and the `Fire` element affinity.
+The defender, a priest unit, which has: `Normal` armour type and the `Water` element affinity.
+
+If `Fire` deals 50% damage to `Water` the calculation would be:
+`5 + (3 * 0.5) = 6.5 damage`
+
+Currently health is defined as a whole number (integer), so this would result in 6 damage taken.
+
+If the defender is, a building, which has: `Siege` armour type and the `Nature` element affinity.
+`Fire` could deal 200% damage to `Nature`. The calculation using the same spear unit attacker would be:
+`2 + (3 * 2) = 8 damage`
 
 ## Element affinities
 
@@ -38,6 +53,9 @@ Attack damage is either `Normal` or `Siege` damage depending on the type of armo
 - Magic (used against all armour types)
 
 ## Armour types
+
+For now, armour is just a type and doesn't have a value.
+If a unit is stronger, it should have more health.
 
 - Normal
 - Siege
