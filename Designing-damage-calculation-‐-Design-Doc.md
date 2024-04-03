@@ -4,6 +4,25 @@ This page is a design document about the damage calculation to use in the game.
 
 It will include details about things that go into the calculation like armour types, damage types and more.
 
+# Damage calculation
+
+On the 3rd of April 2024 we decided to go with the following setup:
+
+- All entities that can attack have 3 types of attack: `Normal`, `Siege` and `Magic`.
+- All entities that can be attacked have one of 2 types of armour: `Normal` or `Siege` (and only one).
+- All entities that can either attack or be attacked have an elemental affinity.
+  - Elemental affinities have a rock-paper-scissor relationship.
+  - The magic damage of the attacker is modified by the relation between their elemental affinity and the defender's elemental affinity.
+    - (For instance, fire gives more damage to nature, but gives less damage to water).
+- When an attacker attacks, they use `Normal` damage and `Magic` damage against defenders with `Normal` armour.
+- When an attacker attacks, they use `Siege` damage and `Magic` damage against defenders with `Siege` armour.
+- Only magic damage is modified by elemental affinity.
+
+The damage calculation is: `attack damage + (magic damage * elemental modifier)`
+
+Attack damage is either `Normal` or `Siege` damage depending on the type of armour the defender has.
+
+
 # Inspirations
 
 There is inspiration to be found from other RTS games.
