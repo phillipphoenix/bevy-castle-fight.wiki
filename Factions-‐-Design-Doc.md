@@ -2,7 +2,7 @@
 
 # Basic Faction Design
 
-All buildings have `Fortified` armour type.
+All buildings have `Siege` armour type.
 All units have `Normal` armour type.
 
 # Humans
