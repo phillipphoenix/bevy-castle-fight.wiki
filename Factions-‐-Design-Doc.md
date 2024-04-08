@@ -2,6 +2,8 @@
 
 # Basic Faction Design
 
+All buildings have `Fortified` armour type.
+All units have `Normal` armour type.
 
 # Humans
 
@@ -9,14 +11,32 @@
 
 ### Barracks
 
-- Element affinity: Sadness
-- Health: 250
-- Armour type: Fortified
+- Element affinity: Light
 
 Unit: Spearman
-- Element affinity: Sadness
-- Health: 50
+- Element affinity: Light
 - Melee
-- Damage: 5
-- Attack type: Pierce
-- Armour type: Light
+
+### Archery range
+
+- Element affinity: Nature
+
+Unit: Archer
+- Element affinity: Nature
+- Ranged
+
+### Mage study
+
+- Element affinity: Fire
+
+Unit: Fire mage
+- Element affinity: Fire
+- Ranged
+
+### Siege workshop
+
+- Element affinity: Earth
+
+Unit: Catapult
+- Element affinity: Earth
+- Ranged
