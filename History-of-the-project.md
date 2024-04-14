@@ -40,3 +40,19 @@ The team grew to include the following people:
 We had an initial meeting, talking about the project and defining some tasks:
 
 ![image](https://github.com/phillipphoenix/bevy-castle-fight/assets/1041154/4eb4bfb3-1e0f-4f6e-b49f-a6479686fc5b)
+
+# The project is starting to take shape - 14th of April 2024
+
+Another person joined the group: Joshua.
+He has previously worked with Phillip on other game projects.
+
+The project has also had some major improvements. It was restructured to better separate concerns and make it easier to see which code relates to what (and to allow multiple people to more easily work on the project at the same time).
+
+Vision was implemented using a KD-tree. This means that for instance units can detect potential targets within a certain range of them. Before this had been implemented using sensor colliders, which had some problems.
+
+A leap has also been made to make be able to define factions as files. A prototype faction is taking shape. The file can define the buildings and units available to a faction including the components to be added to each building or unit. This gives a great deal of flexibility for later, including the potential to add modding into the game.
+
+The game has also been separated into some states like Main Menu and In Game. This work also resulted in a very basic main menu with a play button.
+
+Here is a gif of the current state of the game:
+![bevy-project-7 - using-faction](https://github.com/phillipphoenix/bevy-castle-fight/assets/1041154/1d197f9c-8ce5-4eb6-adc1-a710beb1f3e4)
